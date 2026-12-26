@@ -1,6 +1,6 @@
 'use strict';
 // Bu dosya tool/web_sw.py tarafından üretilir; elle düzenlenmez.
-const ONBELLEK = 'yds-hazirlik-717447cf750bb931';
+const ONBELLEK = 'yds-hazirlik-84e970afd0c17b81';
 const DOSYALAR = [
  "./",
  "assets/AssetManifest.bin",
