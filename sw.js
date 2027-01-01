@@ -1,6 +1,6 @@
 'use strict';
 // Bu dosya tool/web_sw.py tarafından üretilir; elle düzenlenmez.
-const ONBELLEK = 'yds-hazirlik-d8249adfa99949e8';
+const ONBELLEK = 'yds-hazirlik-bfd7c927a7673c69';
 const DOSYALAR = [
  "./",
  "assets/AssetManifest.bin",
@@ -279,7 +279,7 @@ const DOSYALAR = [
  "icons/Icon-maskable-512.png",
  "index.html",
  "main.dart.js",
- "manifest.json"
+ "manifest.json", "tasinma.js"
 ];
 
 self.addEventListener('install', (olay) => {
